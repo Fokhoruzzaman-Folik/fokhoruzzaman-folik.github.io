@@ -52,7 +52,7 @@ Shahjalal University of Science and Technology"
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "https://github.com/Fokhoruzzaman-Folik"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -67,7 +67,7 @@ Shahjalal University of Science and Technology"
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : http://www.linkedin.com/in/fokhoruzzaman-folik-223972317
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -88,7 +88,7 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'A multi-model geospatial framework for assessing urban vegetation, surface heat dynamics, and cooling priorities in Sylhet City Corporation, Bangladesh'    
   conferences:
     title: 'Conference Papers'
 

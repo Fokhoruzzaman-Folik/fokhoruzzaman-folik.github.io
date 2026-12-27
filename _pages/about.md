@@ -7,20 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my personal academic portfolio! I am **Md. Fokhoruzzaman Folik**, a student and researcher in **[Your Department Name]** at **[Your University Name, e.g., Shahjalal University of Science and Technology (SUST)]**. 
+I am Fokhoruzzaman Folik, a student and researcher in Geography and Environment Science at Shahjalal University of Science and Technology (SUST). 
 
-My academic and research interests focus on **[Topic 1, e.g., Geographic Information Systems (GIS)]**, **[Topic 2, e.g., Remote Sensing]**, and **[Topic 3, e.g., Environmental Modeling]**. I am passionate about using data-driven methods and spatial analysis to solve real-world environmental and societal challenges.
+My academic and research interests focus on Geographic Information Systems (GIS), Remote Sensing and Environmental Modeling. I am passionate about using data-driven methods and spatial analysis to solve real-world environmental and societal challenges.
 
-### Research Interests
-* **[Research Area 1]** (e.g., Spatial Data Analysis & Cartography)
-* **[Research Area 2]** (e.g., Climate Change & Urban Sustainability)
-* **[Research Area 3]** (e.g., Machine Learning in Earth Observation)
+Research Interests
+* Spatial Data Analysis
+* Climate Change & Urban Sustainability
+* Machine Learning in Earth Observation
 
-### Education
-* **B.Sc. (Honours) in [Your Subject]** — *[Your University Name]* (Expected [Year] / Present)
-* **Higher Secondary Certificate (HSC)** — *[Your College Name]* ([Year])
+Education
+* B.Sc. (Honours) in Geography and Environment Science — Shahjalal University of Science and Technology (SUST) [2026]
+* MS. in Geography and Environment Science — Shahjalal University of Science and Technology (SUST) (2027/ Present)
 
-### Skills & Tools
-* **GIS & Remote Sensing:** ArcGIS Pro, QGIS, Google Earth Engine
-* **Programming & Data Analysis:** Python, R, Excel
-* **Other:** Academic Writing, Field Surveying, Data Visualization
+Skills & Tools
+* GIS & Remote Sensing: ArcGIS Pro, QGIS, Google Earth Engine
+* Programming & Data Analysis: Python, R, Excel
+* Other: Academic Writing, Field Surveying, Data Visualization
